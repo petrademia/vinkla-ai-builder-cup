@@ -100,6 +100,11 @@ Costs, lead times and emission factors in the recovery options are illustrative 
 
 The rules engine, the full API server and the dataset generator are in a private repository because we plan to commercialize Vinkla. The organizers said in their Q&A session that teams in this position can show evidence in a separate repository. The deployed API runs the real engine, so the live demo exercises it.
 
+## Team
+
+- [Zahrina Aditya](https://zaditya.com), supply chain planner. Brought the idea, designed the planning workflow, defined the planning rules (which orders to look at first, what counts as a shortage, when air freight is worth it) and checked the analysis from a planner's point of view. Her write-up: [What I learned building an AI tool for planners at the AI Builder Cup 2026](https://zaditya.com/writing/ai-builder-cup-2026/).
+- Petrus Wiyadi, software engineer. Built the software.
+
 ## License
 
 Copyright held by the authors. No license is granted for reuse.
